@@ -138,6 +138,9 @@ I was born and raised in Arequipa, Peru. I am completing my medical residency at
 - 2019-2021  
   Member of the research group of medical students *Centro de Investigación y Estudios Médicos (CIEM)*, affiliated with the International Federation of Medical Students’ Associations (IFMSA).  
 
+- September 2026  
+  Presentation of the poster *"What Does “Euvolemia” Mean? Operational Definitions in Acute Decompensated Heart Failure: A Scoping Review"* in the *2026 AMS Jonesboro Regional Meeting*.  
+
 ### Publications and Presentations
 
 - August 2020  
@@ -162,6 +165,10 @@ I was born and raised in Arequipa, Peru. I am completing my medical residency at
 - January 2026  
   Publication of the abstract **"Severe Pediatric COVID-19 During the Predominance of the Lambda Variant at a Referral Hospital in Lima, Peru, 2020–2022"** in the journal *Open Forum Infectious Diseases*.  
   DOI: [10.1093/ofid/ofaf695.740](https://doi.org/10.1093/ofid/ofaf695.740)  
+
+- August 2026  
+  Publication of the article **"Strangulated Adult Bochdalek Hernia With Extensive Small Bowel Necrosis and Septic Shock"** in the journal *Cureus*.  
+  DOI: [10.7759/cureus.115081](https://doi.org/10.7759/cureus.115081)  
 
 ### Extracurricular Activities
 

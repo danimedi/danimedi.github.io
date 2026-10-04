@@ -140,6 +140,9 @@ Mi nombre es Daniel Alejandro Medina Neira. Nací y crecí en Arequipa, Perú. E
 - 2019-2021  
   Miembro del grupo de investigación de estudiantes de medicina "Centro de Investigación y Estudios Médicos (CIEM)", afiliado a "International Federation of Medical Students’ Associations (IFMSA)".  
 
+- Septiembre 2026  
+  Presentación del póster *"What Does “Euvolemia” Mean? Operational Definitions in Acute Decompensated Heart Failure: A Scoping Review"* en la conferencia: *2026 AMS Jonesboro Regional Meeting*.  
+
 ### Publicaciones y presentaciones
 
 - Agosto 2020  
@@ -164,6 +167,10 @@ Mi nombre es Daniel Alejandro Medina Neira. Nací y crecí en Arequipa, Perú. E
 - Enero 2026  
   Publicación del abstract **"Severe Pediatric COVID-19 During the Predominance of the Lambda Variant at a Referral Hospital in Lima, Peru, 2020–2022"** en la revista *Open Forum Infectious Diseases*.  
   DOI: [10.1093/ofid/ofaf695.740](https://doi.org/10.1093/ofid/ofaf695.740)  
+
+- Agosto 2026  
+  Publicación del artículo **"Strangulated Adult Bochdalek Hernia With Extensive Small Bowel Necrosis and Septic Shock"** en la revista *Cureus*.  
+  DOI: [10.7759/cureus.115081](https://doi.org/10.7759/cureus.115081)  
 
 ### Actividades extracurriculares
 
