@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 954
 title: 'Cuento: El sueño de Suksu'
 date: '2022-05-30T15:01:42+00:00'

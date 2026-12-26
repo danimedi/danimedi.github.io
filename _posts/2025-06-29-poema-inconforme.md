@@ -1,4 +1,5 @@
 ---
+lang: es
 title: 'Poema: Inconforme'
 date: 2025-06-29
 permalink: /blog/poema-inconforme/

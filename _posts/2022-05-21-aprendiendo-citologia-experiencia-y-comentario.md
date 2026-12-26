@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 938
 title: 'Aprendiendo citología: experiencia y comentario'
 date: '2022-05-21T16:23:55+00:00'

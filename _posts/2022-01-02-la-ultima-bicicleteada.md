@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 522
 title: La última bicicleteada
 date: '2022-01-02T02:11:34+00:00'

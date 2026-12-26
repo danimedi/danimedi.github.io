@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1268
 title: Amor y libertad
 date: '2022-07-22T15:52:48+00:00'

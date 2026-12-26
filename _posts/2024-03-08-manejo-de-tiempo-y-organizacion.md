@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1535
 title: Manejo de tiempo y organización
 date: '2024-03-08T17:05:54+00:00'

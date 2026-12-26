@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1599
 title: 'SERUMS: Semana -1'
 date: '2024-04-29T00:40:28+00:00'

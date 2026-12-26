@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Algoritmo FSRS en Anki
 date: 2025-03-02
 permalink: /blog/algoritmo-fsrs-anki/

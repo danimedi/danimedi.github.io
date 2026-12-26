@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1386
 title: ¿Cómo aprendí a programar?
 date: '2022-08-22T21:00:55+00:00'

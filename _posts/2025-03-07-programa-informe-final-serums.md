@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Informe final SERUMS automatizado
 date: 2025-03-07
 permalink: /blog/programa-informe-final-serums/

@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1158
 title: Mi vida de fiestero
 date: '2022-06-13T01:16:34+00:00'

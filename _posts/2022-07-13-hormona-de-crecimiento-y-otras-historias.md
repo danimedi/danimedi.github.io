@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1272
 title: Hormona de crecimiento y otras historias
 date: '2022-07-13T20:55:24+00:00'

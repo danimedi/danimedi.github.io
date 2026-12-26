@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1543
 title: 'Internado médico: Consejos de un ex-interno'
 date: '2024-03-16T22:43:44+00:00'

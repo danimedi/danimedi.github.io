@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 514
 title: 'Obra de teatro: El virus de la corrupción'
 date: '2022-01-06T01:07:07+00:00'

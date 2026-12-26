@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1109
 title: 'Cuento: Daniel y los caminantes'
 date: '2022-06-14T21:50:32+00:00'

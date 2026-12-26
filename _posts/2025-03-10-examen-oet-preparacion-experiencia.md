@@ -1,4 +1,5 @@
 ---
+lang: es
 title: 'OET: Preparación y experiencia'
 date: 2025-03-10
 permalink: /blog/examen-oet-preparacion-experiencia/

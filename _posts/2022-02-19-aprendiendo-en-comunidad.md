@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 773
 title: Aprendiendo en comunidad
 date: '2022-02-19T20:03:36+00:00'

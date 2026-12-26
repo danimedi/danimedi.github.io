@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1650
 title: Exdeportista
 date: '2024-12-28T21:59:04+00:00'

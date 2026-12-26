@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1381
 title: Tomando notas en Notion
 date: '2022-08-22T21:19:39+00:00'

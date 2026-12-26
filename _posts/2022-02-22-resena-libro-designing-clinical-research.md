@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 673
 title: 'Reseña y resumen del libro: Designing Clinical Research'
 date: '2022-02-22T22:44:21+00:00'

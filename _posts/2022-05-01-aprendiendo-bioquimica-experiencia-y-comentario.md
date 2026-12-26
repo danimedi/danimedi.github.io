@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 910
 title: 'Aprendiendo bioquímica: Experiencia y comentario'
 date: '2022-05-01T15:40:37+00:00'

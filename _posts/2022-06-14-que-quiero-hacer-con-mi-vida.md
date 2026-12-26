@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1101
 title: ¿Qué quiero hacer con mi vida?
 date: '2022-06-14T21:50:12+00:00'

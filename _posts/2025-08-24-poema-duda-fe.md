@@ -1,4 +1,5 @@
 ---
+lang: es
 title: 'Poema: Duda y fe'
 date: 2025-08-24
 permalink: /blog/poema-duda-fe/

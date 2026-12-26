@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 715
 title: 'Tutorial de Anki: Diseñando tipos de notas (avanzado)'
 date: '2022-02-13T23:57:32+00:00'

@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 864
 title: Creando mazo de Anki para vocabulario de un nuevo idioma
 date: '2022-04-03T14:30:44+00:00'

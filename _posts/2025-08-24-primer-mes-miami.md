@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Primer mes en Miami
 date: 2025-08-24
 permalink: /blog/primer-mes-miami/

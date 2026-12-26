@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1568
 title: Guía para el estudiante de medicina
 date: '2024-04-01T19:21:43+00:00'

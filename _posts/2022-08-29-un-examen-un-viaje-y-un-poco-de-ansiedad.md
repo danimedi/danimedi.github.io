@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1416
 title: Un examen, un viaje y un poco de ansiedad
 date: '2022-08-29T23:53:21+00:00'

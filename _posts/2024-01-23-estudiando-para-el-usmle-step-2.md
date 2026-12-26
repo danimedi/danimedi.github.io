@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1502
 title: Estudiando para el USMLE Step 2
 date: '2024-01-23T04:06:51+00:00'

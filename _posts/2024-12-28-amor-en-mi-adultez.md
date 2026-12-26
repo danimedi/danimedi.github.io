@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1653
 title: Amor en mi adultez
 date: '2024-12-28T22:26:00+00:00'

@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1413
 title: Por qué no me crece la barba
 date: '2022-08-29T23:53:27+00:00'

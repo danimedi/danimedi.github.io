@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1531
 title: Cómo prepararse para un examen
 date: '2024-03-02T01:25:06+00:00'

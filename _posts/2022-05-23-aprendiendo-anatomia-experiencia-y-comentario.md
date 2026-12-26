@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1070
 title: 'Aprendiendo anatomía: experiencia y comentario'
 date: '2022-05-23T00:14:33+00:00'

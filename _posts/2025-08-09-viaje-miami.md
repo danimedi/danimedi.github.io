@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Viaje a Miami y primeros días
 date: 2025-08-09
 permalink: /blog/viaje-miami/

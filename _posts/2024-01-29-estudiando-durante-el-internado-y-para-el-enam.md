@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1514
 title: Estudiando durante el internado (y para el ENAM)
 date: '2024-01-29T04:59:32+00:00'

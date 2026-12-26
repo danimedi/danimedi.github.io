@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Seleccionando una plaza SERUMS
 date: 2025-04-04
 permalink: /blog/seleccionando-plaza-serums/

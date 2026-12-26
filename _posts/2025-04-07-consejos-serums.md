@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Consejos para el SERUMS
 date: 2025-04-07
 permalink: /blog/consejos-serums/

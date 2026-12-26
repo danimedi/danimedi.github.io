@@ -1,4 +1,5 @@
 ---
+lang: es
 title: 'Hablemos del SERUMS: Problemas y Propuestas'
 date: 2025-05-06
 permalink: /blog/hablemos-del-serums/

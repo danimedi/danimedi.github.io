@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 547
 title: Quien mucho abarca poco aprieta
 date: '2022-01-29T03:47:48+00:00'

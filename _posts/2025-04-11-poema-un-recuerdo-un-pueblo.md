@@ -1,4 +1,5 @@
 ---
+lang: es
 title: 'Poema: Un recuerdo, un pueblo'
 date: 2025-04-11
 permalink: /blog/poema-un-recuerdo-un-pueblo/

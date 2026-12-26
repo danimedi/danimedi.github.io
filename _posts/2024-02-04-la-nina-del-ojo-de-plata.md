@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1526
 title: 'Cuento: La niña del ojo de plata'
 date: '2024-02-04T13:27:27+00:00'

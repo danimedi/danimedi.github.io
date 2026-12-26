@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1200
 title: 'Poema: Latidos de una mente sencilla'
 date: '2022-06-21T15:27:57+00:00'

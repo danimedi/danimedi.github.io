@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1377
 title: Mi nueva forma de organizar mi vida
 date: '2022-08-22T21:14:48+00:00'

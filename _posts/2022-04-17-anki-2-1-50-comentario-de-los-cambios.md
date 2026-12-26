@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 896
 title: 'Anki 2.1.50: comentario de los cambios'
 date: '2022-04-17T21:10:13+00:00'

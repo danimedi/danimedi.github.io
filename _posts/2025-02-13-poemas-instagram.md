@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Mis poemas de Instagram
 date: 2025-02-13
 permalink: /blog/poemas-instagram/

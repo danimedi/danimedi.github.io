@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Posible mudanza digital
 date: 2025-02-09
 permalink: /blog/posible-mudanza-digital/

@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 914
 title: Intentando tener una rotación clínica en Estados Unidos
 date: '2022-05-23T01:09:37+00:00'

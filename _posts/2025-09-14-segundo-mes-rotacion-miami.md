@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Segundo mes de rotación en Miami
 date: 2025-09-14
 permalink: /blog/segundo-mes-rotacion-miami/

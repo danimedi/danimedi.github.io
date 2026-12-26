@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 702
 title: Aprendizaje como creador de contenido
 date: '2022-02-06T02:24:38+00:00'

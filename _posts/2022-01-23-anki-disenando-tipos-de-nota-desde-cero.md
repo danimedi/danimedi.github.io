@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 519
 title: 'Tutorial de Anki: Diseñando tipos de nota desde cero (básico)'
 date: '2022-01-23T23:55:39+00:00'

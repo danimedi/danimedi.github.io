@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 624
 title: Dando el USMLE Step 1
 date: '2022-01-17T03:19:22+00:00'

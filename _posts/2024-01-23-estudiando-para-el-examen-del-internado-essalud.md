@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1505
 title: Estudiando para el examen del internado (EsSalud)
 date: '2024-01-23T04:12:59+00:00'

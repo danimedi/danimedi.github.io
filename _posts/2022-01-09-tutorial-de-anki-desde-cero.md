@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 512
 title: 'Tutorial de Anki: Comenzando a usar Anki desde cero'
 date: '2022-01-09T15:20:04+00:00'

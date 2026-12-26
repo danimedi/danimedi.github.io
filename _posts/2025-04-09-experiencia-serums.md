@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Mi experiencia en el SERUMS
 date: 2025-04-09
 permalink: /blog/experiencia-serums/

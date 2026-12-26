@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Última semana de agosto 2025
 date: 2025-08-30
 permalink: /blog/ultima-semana-agosto-2025/

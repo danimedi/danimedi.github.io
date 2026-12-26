@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1147
 title: Compartiendo cosas cotidianas
 date: '2022-06-10T21:21:34+00:00'

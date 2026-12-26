@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Un futuro incierto
 date: 2025-04-19
 permalink: /blog/medico-futuro-incierto/

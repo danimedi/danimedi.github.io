@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1225
 title: Preparación física para natación
 date: '2022-06-27T14:41:48+00:00'

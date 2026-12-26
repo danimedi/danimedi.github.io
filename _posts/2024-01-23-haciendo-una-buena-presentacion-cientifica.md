@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1118
 title: Haciendo una buena presentación científica
 date: '2024-01-23T04:46:39+00:00'

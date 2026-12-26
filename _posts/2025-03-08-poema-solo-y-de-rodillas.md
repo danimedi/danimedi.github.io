@@ -1,4 +1,5 @@
 ---
+lang: es
 title: 'Poema: Solo y de rodillas'
 date: 2025-03-08
 permalink: /blog/poema-solo-y-de-rodillas/

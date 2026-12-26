@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1281
 title: 'Canción: Fratres in Finem'
 date: '2022-07-09T19:41:28+00:00'

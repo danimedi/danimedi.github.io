@@ -1,4 +1,5 @@
 ---
+lang: es
 title: 'Rotación en Miami: Final'
 date: 2025-10-01
 permalink: /blog/miami-final-segundo-mes/

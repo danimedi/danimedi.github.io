@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Nuevos paisajes
 date: 2026-02-02
 permalink: /blog/nuevos-paisajes/

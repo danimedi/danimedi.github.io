@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Un viaje a Lima inesperado
 date: 2026-08-13
 permalink: /blog/viaje-lima-inesperado/

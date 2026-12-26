@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 1262
 title: Buscando paz y no felicidad
 date: '2024-01-23T04:27:07+00:00'

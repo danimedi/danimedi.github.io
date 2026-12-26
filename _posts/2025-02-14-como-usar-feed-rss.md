@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Cómo usar el feed RSS
 date: 2025-02-14
 permalink: /blog/como-usar-feed-rss/

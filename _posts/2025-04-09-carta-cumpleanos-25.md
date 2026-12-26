@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Carta de cumpleaños
 date: 2025-04-09
 permalink: /blog/carta-cumpleanos-25/

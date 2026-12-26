@@ -1,4 +1,5 @@
 ---
+lang: es
 title: Catarsis
 date: 2025-02-19
 permalink: /blog/catarsis-serums/

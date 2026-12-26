@@ -1,4 +1,5 @@
 ---
+lang: es
 id: 853
 title: 'Anki: problemas y soluciones de mazos colaborativos'
 date: '2022-03-13T20:26:10+00:00'
