@@ -31,7 +31,7 @@ Realicé una [playlist en mi canal de YouTube](https://www.youtube.com/playlist?
     - [Método personal](#método-personal)
     - [Anki](#anki)
         - [AnKing deck](#anking-deck)
-    - [¿Y qué hay con las clases?](#¿y-qué-hay-con-las-clases)
+    - [¿Y qué hay con las clases?](#y-qué-hay-con-las-clases)
 - [Siguientes años: parte clínica](#siguientes-años-parte-clínica)
     - [Cursos y recursos](#cursos-y-recursos)
         - [Medicina interna](#medicina-interna)
@@ -196,7 +196,7 @@ Con este método aprendo información y continúo estudiando estos temas incluso
 
 ### Anki
 
-Anki es un programa para crear y usar flashcards para estudio. Considero que usar este programa me sirvió mucho, especialmente para aprender detalles específicos. En [mi canal de YouTube](https://www.youtube.com/@danimedi555) y también en esta página web hice varios videos y posts sobre este tema (en [este link]({{ '/blog/category/anki/' | relative_url }}) pueden encontrar varios posts al respecto). Podrían dar un vistazo a estos recursos si quieren aprender más del tema.
+Anki es un programa para crear y usar flashcards para estudio. Considero que usar este programa me sirvió mucho, especialmente para aprender detalles específicos. En [mi canal de YouTube](https://www.youtube.com/@danimedi555) y también en esta página web hice varios videos y posts sobre este tema (en [este link]({{ '/categories/' | relative_url }}#study-anki) pueden encontrar varios posts al respecto). Podrían dar un vistazo a estos recursos si quieren aprender más del tema.
 
 #### AnKing deck
 

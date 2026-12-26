@@ -17,7 +17,7 @@ title: Blog
       <h2>Categories</h2>
       <ul>
         {%- for category in site.categories -%}
-        <li><a href="{{ "/categories/" | relative_url }}#{{ category[0] | downcase | replace: ' ', '-' }}">{{ category[0] }}</a></li>
+        <li><a href="{{ "/categories/" | relative_url }}#{{ category[0] | downcase | replace: ' & ', '-' | replace: ' ', '-' }}">{{ category[0] }}</a></li>
         {%- endfor -%}
       </ul>
     </aside>

@@ -583,7 +583,7 @@ Los estudios que usan datos ya existentes puede ser una alternativa conveniente 
 - Ensayos clínicos específicos pueden ser identificados mediante listas de estudios financiados por el gobierno (<http://clinicaltrials.gov> o <http://report.nih.gov>).
 - Los aspectos estadísticos de una revisión sistemática son llamados metaanálisis.
 - Revisiones sistemáticas son también una gran oportunidad para un investigador nuevo. A pesar de que requiere mucho tiempo y esfuerzo, generalmente no requiere muchos recursos. Completar una buena revisión sistemática requiere gran conocimiento del tema y su publicación establece al investigador como “experto” en esa pregunta de investigación. Además, sus contribuciones pueden ser importantes y sus hallazgos son particularmente útiles para el desarrollo de guías de práctica clínica.
-- Una buena fuente de información de los métodos para conducir revisiones sistemáticas de alta calidad puede encontrarse en el [Cochrane Handbook for Systematic Reviews](http://handbook.chocrane.org).
+- Una buena fuente de información de los métodos para conducir revisiones sistemáticas de alta calidad puede encontrarse en el [Cochrane Handbook for Systematic Reviews](https://training.cochrane.org/handbook).
 - Diferentes formas de calcular el *summary estimate* e intervalo de confianza en una revisión sistemática pueden dar resultados diferentes.
 
 ## Sección 3: Implementación
