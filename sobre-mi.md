@@ -173,11 +173,11 @@ Mi nombre es Daniel Alejandro Medina Neira. Nací y crecí en Arequipa, Perú. E
   Publicación del artículo **"Strangulated Adult Bochdalek Hernia With Extensive Small Bowel Necrosis and Septic Shock"** en la revista *Cureus*.  
   DOI: [10.7759/cureus.115081](https://doi.org/10.7759/cureus.115081)  
 
-- November 2026  
+- Noviembre 2026  
   Publicación del artículo **"Toxicity and severe hematological complications following sodium stibogluconate treatment in a 4-month-old infant suffering from cutaneous leishmaniasis: a case report from Peru"** en la revista *Therapeutic Advances in Infectious Disease*.  
   DOI: [10.1177/20499361261464382](https://doi.org/10.1177/20499361261464382)  
 
-- 2026  
+- Noviembre 2026  
   Publicación del artículo de revisión **"Two-drug antiretroviral therapy in Latin America: from global clinical trials to national HIV guidelines throughout the region"** en la revista *Le Infezioni in Medicina*.  
   DOI: [10.53854/liim-3404-2](https://www.infezmed.it/media/articoli-html/Vol_34_4_2026_2.html)  
 

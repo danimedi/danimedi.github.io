@@ -174,7 +174,7 @@ I was born and raised in Arequipa, Peru. I am completing my medical residency at
   Publication of the article **"Toxicity and severe hematological complications following sodium stibogluconate treatment in a 4-month-old infant suffering from cutaneous leishmaniasis: a case report from Peru"** in the journal *Therapeutic Advances in Infectious Disease*.  
   DOI: [10.1177/20499361261464382](https://doi.org/10.1177/20499361261464382)  
 
-- 2026  
+- November 2026  
   Publication of the review article **"Two-drug antiretroviral therapy in Latin America: from global clinical trials to national HIV guidelines throughout the region"** in the journal *Le Infezioni in Medicina*.  
   DOI: [10.53854/liim-3404-2](https://www.infezmed.it/media/articoli-html/Vol_34_4_2026_2.html)  
 
