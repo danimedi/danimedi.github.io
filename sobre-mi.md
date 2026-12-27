@@ -179,7 +179,7 @@ Mi nombre es Daniel Alejandro Medina Neira. Nací y crecí en Arequipa, Perú. E
 
 - 2026  
   Publicación del artículo de revisión **"Two-drug antiretroviral therapy in Latin America: from global clinical trials to national HIV guidelines throughout the region"** en la revista *Le Infezioni in Medicina*.  
-  DOI: [10.53854/liim-3404-2](https://doi.org/10.53854/liim-3404-2)  
+  DOI: [10.53854/liim-3404-2](https://www.infezmed.it/media/articoli-html/Vol_34_4_2026_2.html)  
 
 ### Actividades extracurriculares
 

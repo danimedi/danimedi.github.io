@@ -176,7 +176,7 @@ I was born and raised in Arequipa, Peru. I am completing my medical residency at
 
 - 2026  
   Publication of the review article **"Two-drug antiretroviral therapy in Latin America: from global clinical trials to national HIV guidelines throughout the region"** in the journal *Le Infezioni in Medicina*.  
-  DOI: [10.53854/liim-3404-2](https://doi.org/10.53854/liim-3404-2)  
+  DOI: [10.53854/liim-3404-2](https://www.infezmed.it/media/articoli-html/Vol_34_4_2026_2.html)  
 
 ### Extracurricular Activities
 
